@@ -7,7 +7,7 @@
 
 Software & DevOps Engineer at [Pragmatech AI Solutions](https://pragmatech.ai/), and MSc student in Web Engineering at the University of Oviedo. Open to new opportunities.
 
-<a href="https://adrianmf.dev"><img src="https://img.shields.io/badge/Website-adrianmf.dev-18191A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a> <a href="https://cv.adrianmf.dev"><img src="https://img.shields.io/badge/Curriculum-cv.adrianmf.dev-18191A?style=flat-square&logo=readthedocs&logoColor=white" alt="Curriculum"></a> <a href="https://www.linkedin.com/in/adrianmfuentes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:contact@adrianmf.dev"><img src="https://img.shields.io/badge/Email-contact%40adrianmf.dev-8C6D3A?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://adrianmf.dev"><img src="https://img.shields.io/badge/Website-adrianmf.dev-18191A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a> <a href="https://www.linkedin.com/in/adrianmfuentes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:contact@adrianmf.dev"><img src="https://img.shields.io/badge/Email-contact%40adrianmf.dev-8C6D3A?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 
 ### A little about me
 

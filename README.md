@@ -43,9 +43,9 @@ Software & DevOps Engineer at [Pragmatech AI Solutions](https://pragmatech.ai/),
 | | |
 |:--|:--|
 | 2026.10 to now | Software & DevOps Engineer, Pragmatech AI Solutions |
-| 2026 to now | MSc in Web Engineering, University of Oviedo (in progress) |
+| 2026.09 to now | MSc in Web Engineering, University of Oviedo (in progress) |
 | 2026.02 to 2026.04 | Software Engineering Intern, Indra ATM, iTEC & Internal Solutions (Feb to May) |
-| 2022 to 2026 | BSc in Software Engineering, University of Oviedo. Thesis graded 10/10, honours in Software Architecture |
+| 2022.09 to 2026.07 | BSc in Software Engineering, University of Oviedo. Thesis graded 10/10, honours in Software Architecture |
 
 ### Contributions
 
